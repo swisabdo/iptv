@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium IPTV Service - Best Live Streaming of Global Channels</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* الأساسيات */
+        :root {
+            --primary: #2c5aa0;
+            --secondary: #ff6b00;
+            --dark: #222;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--primary);
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .btn:hover {
+            background: #1e3d6f;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .btn-secondary {
+            background: var(--secondary);
+        }
+        
+        .btn-secondary:hover {
+            background: #cc5500;
+        }
+        
+        /* الهيدر */
+        header {
+            background: white;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo i {
+            margin-left: 10px;
+            color: var(--secondary);
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin: 0 15px;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* قسم البطل */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #1e3d6f 100%);
+            color: white;
+            padding: 180px 0 100px;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        /* الميزات */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        
+        /* الباقات */
+        .pricing {
+            background: #f0f4f8;
+        }
+        
+        .pricing-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .pricing-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+            position: relative;
+        }
+        
+        .pricing-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .pricing-header {
+            background: var(--primary);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .pricing-header h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+        
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin: 15px 0;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            font-weight: normal;
+        }
+        
+        .pricing-body {
+            padding: 30px;
+        }
+        
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 30px;
+        }
+        
+        .pricing-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            align-items: center;
+        }
+        
+        .pricing-features li i {
+            color: var(--secondary);
+            margin-left: 10px;
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 30px;
+            transform: rotate(45deg);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        /* طرق الدفع */
+        .payment-methods {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .payment-method {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            width: 200px;
+        }
+        
+        .payment-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        
+        .paypal {
+            color: #003087;
+        }
+        
+        .wise {
+            color: #9c3;
+        }
+        
+        /* قسم الشهادات */
+        .testimonials {
+            background: white;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+        }
+        
+        .testimonial-text:before {
+            content: """;
+            font-size: 4rem;
+            color: var(--primary);
+            opacity: 0.2;
+            position: absolute;
+            top: -20px;
+            right: -10px;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-left: 15px;
+        }
+        
+        /* الأسئلة الشائعة */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s, padding 0.3s;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+        
+        /* الفوتر */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50px;
+            height: 2px;
+            background: var(--secondary);
+        }
+        
+        .footer-links {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: #aaa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+        
+        /* نموذج الدفع */
+        .payment-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-content {
+            background: white;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            position: relative;
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--gray);
+        }
+        
+        .modal-title {
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+        
+        .payment-form {
+            margin-top: 20px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        
+        /* التجاوب مع الأجهزة المحمولة */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                margin-bottom: 10px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu {
+                display: block;
+            }
+            
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .payment-methods {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- الهيدر -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-tv"></i>
+                <span>IPTV Pro</span>
+            </div>
+            
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Plans</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم البطل -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Best IPTV Service to Watch All Global Channels</h1>
+            <p>Enjoy over 20,000 TV channels and 80,000 movies & series in high quality without buffering.</p>
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn">Subscribe Now</a>
+                <a href="#features" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الميزات -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Our Service?</h2>
+                <p>We provide the best viewing experience with exclusive features you won't find elsewhere.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-satellite-dish"></i>
+                    </div>
+                    <h3>More than 20,000 channels</h3>                
+<p>All USA and international channels, sports, movies and series</p>          
+      </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hd-video"></i>
+                    </div>
+                    <h3>Ultra HD & 4K Quality</h3>
+                    <p>Stream in high definition up to 4K without buffering and with excellent stability.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Fast servers</h3>
+                    <p>The most powerful USA servers with super-fast speed to ensure no interruptions.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Compatible with all devices.</h3>
+                    <p>Works on smart TV, phone, computer, and all other devices</p>                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Technical Support</h3>
+                    <p>A technical support team is available 24/7 to assist you at any time</p>                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-redo"></i>
+                    </div>
+                    <h3>Automatic renewal</h3>
+                    <p>Automatic renewal of subscriptions to avoid service interruption</p>                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الباقات -->
+    <section id="pricing" class="section pricing">
+        <div class="container">
+            <div class="section-title">
+<h2>Subscription Packages</h2>
+<p>Choose the package that suits you and enjoy the best IPTV offers on the market</p>            </div>
+            
+            <div class="pricing-cards">
+                <!-- الباقة الأساسية -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+<h3>Basic Package</h3>                        <div class="price">$89 <span>/Year</span></div>
+<p>Suitable for new users</p>                    </div>
+                    <div class="pricing-body">
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 10,000 TV channel</li>
+                            <li><i class="fas fa-check"></i> 40,000 Movie and TV series</li>
+                            <li><i class="fas fa-check"></i> Quality up to HD</li>
+                            <li><i class="fas fa-check"></i> One connected device</li>
+                            <li><i class="fas fa-check"></i> 24/7 technical support</li>
+                        </ul>
+                        <button class="btn" onclick="openPaymentModal('basic')">Subscribe Now</button>
+                    </div>
+                </div>
+                
+                <!-- الباقة المتوسطة -->
+                <div class="pricing-card">
+                    <div class="popular-badge">Most requested</div>
+                    <div class="pricing-header">
+                        <h3>Medium package</h3>
+                        <div class="price">$98 <span>/Year</span></div>
+                        <p>Best for families</p>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 15,000 TV channel</li>
+                            <li><i class="fas fa-check"></i> 60,000 Movie and TV series</li>
+                            <li><i class="fas fa-check"></i> Quality up to Full HD</li>
+                            <li><i class="fas fa-check"></i> 3 Simultaneously connected devices</li>
+                            <li><i class="fas fa-check"></i> 24/7 technical support</li>
+                        </ul>
+                        <button class="btn" onclick="openPaymentModal('premium')">Subscribe Now</button>
+                    </div>
+                </div>
+                
+                <!-- الباقة المميزة -->
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Premium Package</h3>
+                        <div class="price">$129 <span>/Year</span></div>
+                        <p>For professional viewing</p>
+                    </div>
+                    <div class="pricing-body">
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check"></i> 20,000+ TV channel</li>
+                            <li><i class="fas fa-check"></i> 80,000+ Movie and TV series</li>
+                            <li><i class="fas fa-check"></i> Quality up to 4K</li>
+                            <li><i class="fas fa-check"></i> 5 Simultaneously connected devices</li>
+                            <li><i class="fas fa-check"></i> 24/7 technical support</li>
+                        </ul>
+                        <button class="btn" onclick="openPaymentModal('ultimate')">Subscribe Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="payment-methods">
+                <div class="payment-method">
+                    <div class="payment-icon paypal">
+                        <i class="fab fa-paypal"></i>
+                    </div>
+                    <h3>PayPal</h3>
+<p>Safe and fast payment</p>          
+      </div>
+                
+                <div class="payment-method">
+                    <div class="payment-icon wise">
+                        <i class="fas fa-money-bill-transfer"></i>
+                    </div>
+                    <h3>Wise</h3>
+                    <p>International bank transfer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم آراء العملاء -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-title">
+<h2>Our Customers' Reviews</h2>
+<p>Real testimonials from our grateful customers who appreciate our outstanding services</p>            </div>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+"Best IPTV service I have ever tried, channels work smoothly, high quality and technical support is responsive."                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">K</div>
+                        <div class="author-info">
+<h4>Kris A Newman</h4>
+<p>Customer for 8 months</p>                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+"I bought the premium package and I'm very happy with the service. All sports channels are available and the streaming is stable with no interruptions."                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">B</div>
+                        <div class="author-info">
+<h4>Brett Cook</h4>
+<p>Customer for a year</p>                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+"The picture quality is excellent, especially the 4K channels. Paying via PayPal is easy and secure. I recommend subscribing to them."                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">C</div>
+                        <div class="author-info">
+<h4>Catherine Chavis</h4>
+<p>Customer for 6 months</p>                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section id="faq" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+<p>Answers to the most frequently asked questions about our service</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                    <span>What devices are compatible with the service?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                    <p>Our service works on all smart devices including: Smart TVs (Samsung, LG, Android TV), set-top boxes (MAG, Formuler), smartphones and tablets (Android, iOS), PCs (Windows, Mac), and other devices like Amazon Fire TV Stick and Apple TV.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                    <span>How can I pay for the service?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                    <p>We accept PayPal for direct electronic payment, and Wise for international bank transfers. All payment methods are secure and encrypted to protect your information.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                    <span>What happens after the subscription ends?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                    <p>The service will be automatically suspended. We’ll send you reminders one week before expiry. You can renew your subscription at any time through your account on our website.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                    <span>Can I use the service on multiple devices?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                    <p>Yes, depending on the plan. Basic allows 1 device, Medium allows 3 devices, and Premium allows 5 devices simultaneously.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                    <span>What if I face a technical issue?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                    <p>Our support team is available 24/7 to help you with any issue. You can contact us via email, live chat on the website, or through WhatsApp.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الفوتر -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                <h3>About Us</h3>
+                <p>We have been leading IPTV service providers since 2015, offering the best viewing experience with outstanding support and 24/7 customer service.</p>
+                    <div class="social-links" style="margin-top: 20px;">
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.2rem;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: white; margin-left: 15px; font-size: 1.2rem;"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Plans</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+                
+                <div class="footer-column">
+                    <h3>Call Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope" style="margin-left: 8px;"></i> iptvextremehd@gmail.com</li>
+                        <li><i class="fas fa-phone" style="margin-left: 8px;"></i> +1(762)677-3732</li>
+                        <li><i class="fas fa-map-marker-alt" style="margin-left: 8px;"></i> Atlanta, Georgia(GA), 30329</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>All rights reserved &copy; 2025 IPTV Pro</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- نافذة الدفع -->
+    <div id="paymentModal" class="payment-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closePaymentModal()">&times;</span>
+            <h2 class="modal-title">Complete the purchase process</h2>
+            
+            <div class="payment-form">
+                <div class="form-group">
+                    <label for="package">Selected Package</label>
+                    <select id="package">
+                        <option value="basic">Basic Package - $89/year</option>
+                        <option value="premium">Medium Package - $98/year</option>
+                        <option value="ultimate">Premium Package - $129/year</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" placeholder="Enter your full name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                </div>
+                
+                <div class="form-group">
+                    <label>Payment method</label>
+                    <div style="display: flex; gap: 10px; margin-top: 10px;">
+                        <button class="btn" style="flex: 1;" onclick="selectPayment('paypal')">
+                            <i class="fab fa-paypal"></i> PayPal
+                        </button>
+                        <button class="btn btn-secondary" style="flex: 1;" onclick="selectPayment('wise')">
+                            <i class="fas fa-money-bill-transfer"></i> Wise
+                        </button>
+                    </div>
+                </div>
+                
+                <div id="paypalSection" class="payment-section" style="display: none;">
+<p>You will be directed to a secure PayPal page to complete your payment.</p>                    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+                        <input type="hidden" name="cmd" value="_xclick">
+                        <input type="hidden" name="business" value="swisabdo@gmail.com">
+                        <input type="hidden" name="item_name" value="IPTV Subscription">
+                        <input type="hidden" name="amount" id="paypalAmount" value="89.00">
+                        <input type="hidden" name="currency_code" value="USD">
+                        <button type="submit" class="btn" style="width: 100%; margin-top: 15px;">
+Pay via PayPal                        </button>
+                    </form>
+                </div>
+                
+                <div id="wiseSection" class="payment-section" style="display: none;">
+<p>To complete your payment via Wise, please use the following account information:</p>                    
+<div style="background: #f8f9fa; padding: 15px; border-radius: 5px; margin: 15px 0;">
+                        <p><strong>Recipient's name:</strong> ABDELLAH ENNACHTI</p>
+                        <p><strong>E-mail:</strong> swisabdo@gmail.com</p>
+                        <p><strong>Country:</strong> USA </p>
+                    </div>
+<p>After completing the transfer, please send the payment notification to iptvextremehd@gmail.com  and we will activate your account within 24 hours.</p>                    <button class="btn btn-secondary" style="width: 100%; margin-top: 15px;" onclick="alert('Thank you! Please send payment notification to swisabdo@gmail.com')">
+Confirm the completion of the transfer                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // فتح وإغلاق نافذة الدفع
+        function openPaymentModal(packageType) {
+            document.getElementById('paymentModal').style.display = 'flex';
+            document.getElementById('package').value = packageType;
+            updatePayPalAmount();
+        }
+        
+        function closePaymentModal() {
+            document.getElementById('paymentModal').style.display = 'none';
+            document.getElementById('paypalSection').style.display = 'none';
+            document.getElementById('wiseSection').style.display = 'none';
+        }
+        
+        // تحديث سعر PayPal بناءً على الباقة المختارة
+        function updatePayPalAmount() {
+            const packageSelect = document.getElementById('package');
+            const paypalAmount = document.getElementById('paypalAmount');
+            
+            if (packageSelect.value === 'basic') {
+                paypalAmount.value = '89.00';
+            } else if (packageSelect.value === 'premium') {
+                paypalAmount.value = '98.00';
+            } else if (packageSelect.value === 'ultimate') {
+                paypalAmount.value = '129.00';
+            }
+        }
+        
+        // اختيار طريقة الدفع
+        function selectPayment(method) {
+            document.getElementById('paypalSection').style.display = 'none';
+            document.getElementById('wiseSection').style.display = 'none';
+            
+            if (method === 'paypal') {
+                document.getElementById('paypalSection').style.display = 'block';
+            } else if (method === 'wise') {
+                document.getElementById('wiseSection').style.display = 'block';
+            }
+        }
+        
+        // الأسئلة الشائعة
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentNode;
+                item.classList.toggle('active');
+            });
+        });
+        
+        // تحديث سعر PayPal عند تغيير الباقة
+        document.getElementById('package').addEventListener('change', updatePayPalAmount);
+        
+        // إغلاق نافذة الدفع عند النقر خارجها
+        window.addEventListener('click', (event) => {
+            const modal = document.getElementById('paymentModal');
+            if (event.target === modal) {
+                closePaymentModal();
+            }
+        });
+    </script>
+</body>
+</html>
